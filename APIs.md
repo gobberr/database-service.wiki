@@ -9,6 +9,32 @@
 | `DELETE` | `/delete-events`    | delete of events in this day for the logged user
 | `DELETE` | `/delete-day`    | delete the previous merge day if already exist in database
 
+### `/get-events-list` required parameters
+
+The object sended must be a json with the following parameters
+
+| Field parameter | Description |
+|-----------------------|-------------|
+| `googleId` | ID google of logged user |
+
+### `/get-day` required parameters
+
+The object sended must be a json with the following parameters
+
+| Field parameter | Description |
+|-----------------------|-------------|
+| `googleId` | ID google of logged user |
+
+### `/get-merge-events` required parameters
+
+The object sended must be a json with the following parameters
+
+| Field parameter | Description |
+|-----------------------|-------------|
+| `googleId` | ID google of logged user |
+| `room` | List of available rooms in Povo |
+| `events` | List of events |
+
 
 ### `/put-event` required parameters
 
@@ -23,6 +49,15 @@ The object sended must be a json with the following parameters
 | `end_time` | Time in the format `hh:mm` |
 
 ### `/delete-events` required parameters
+
+The object sended must be a json with the following parameters
+
+| Field parameter | Description |
+|-----------------------|-------------|
+| `googleId` | ID google of logged user |
+
+
+### `/delete-day` required parameters
 
 The object sended must be a json with the following parameters
 
