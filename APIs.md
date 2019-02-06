@@ -1,4 +1,4 @@
-## APIs documentation:
+# APIs list
 
 | type | resource      | description                       |
 |:--------------|:--------------|:----------------------------------|
@@ -9,6 +9,7 @@
 | `DELETE` | `/delete-events`    | delete of events in this day for the logged user
 | `DELETE` | `/delete-day`    | delete the previous merge day if already exist in database
 
+# APIs description
 ### `/get-events-list` required parameters
 
 The object sended must be a json with the following parameters
