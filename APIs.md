@@ -21,3 +21,11 @@ The object sended must be a json with the following parameters
 | `date` | Date in the format `dd-mm-yyyy` |
 | `start_time` | Time in the format `hh:mm` |
 | `end_time` | Time in the format `hh:mm` |
+
+### `/delete-events` required parameters
+
+The object sended must be a json with the following parameters
+
+| Field parameter | Description |
+|-----------------------|-------------|
+| `googleId` | ID google of logged user |
